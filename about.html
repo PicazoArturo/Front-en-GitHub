@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="estilos.css">
+    <!-- SweetAlert2 para mensajes modales (Reemplaza a alert()) -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="index.html" class="nav-logo">MiSitio</a>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About Us</a>
+        </div>
+        <div class="nav-right">
+            <span id="userName" class="user-name"></span>
+            <button id="loginBtn" class="icon-btn" title="Login">
+                <span class="login-icon">🔒</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Secciones principales -->
+    <main>
+        <section id="about">
+            <h1>Detalles Técnicos del Proyecto</h1>
+            <p>Este proyecto es un ejemplo de una aplicación web moderna que utiliza:</p>
+            <ul>
+                <li>**Frontend:** HTML5, CSS3 y JavaScript vanilla.</li>
+                <li>**Interactividad:** Se utiliza la librería SweetAlert2 para reemplazar los avisos de `alert()` nativos del navegador, ofreciendo una experiencia de usuario más limpia y consistente.</li>
+                <li>**Backend (Simulado):** La lógica de autenticación se conecta a un servidor Express (`http://localhost:3000/api/login`), simulando un inicio de sesión real.</li>
+                <li>**Diseño:** Se implementó un *footer* fijo en la parte baja del *viewport* utilizando CSS `position: fixed;`.</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Modal de Login -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            <h2>Iniciar Sesión</h2>
+            <form id="formLogin">
+                <input type="text" id="login" placeholder="Usuario" required>
+                <input type="password" id="password" placeholder="Contraseña" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer Fijo con Recuadro -->
+    <footer class="footer">
+        <div class="footer-content">
+            © 2024 Creado por: Arturo Picazo| Fecha: 21/10/2025
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    
+</body>
+</html>
